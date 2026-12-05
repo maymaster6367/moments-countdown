@@ -1,0 +1,21 @@
+
+{
+  "id": "/",
+  "name": "Moments",
+  "short_name": "Moments",
+  "description": "Seus momentos especiais, sempre com você.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D1220",
+  "theme_color": "#0D1220",
+  "icons": [
+    {
+      "src": "/moments-icon.png",
+      "sizes":"604x604",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
